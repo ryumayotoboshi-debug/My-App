@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My App</title>
+<style>
+body{
+font-family:sans-serif;
+text-align:center;
+margin-top:40vh;
+}
+button{
+font-size:20px;
+padding:10px 20px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Counter</h1>
+<p id="count">0</p>
+
+<button onclick="add()">+</button>
+
+<script>
+let count = 0
+function add(){
+count++
+document.getElementById("count").textContent = count
+}
+</script>
+
+</body>
+</html>
